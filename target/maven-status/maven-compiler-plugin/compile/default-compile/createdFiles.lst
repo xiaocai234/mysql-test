@@ -1,0 +1,4 @@
+com\learning\mysqltest\mapper\DouyinUserMapper.class
+com\learning\mysqltest\domain\entity\table\DouyinUserTableDef.class
+com\learning\mysqltest\mapper\DouyinContentMapper.class
+com\learning\mysqltest\MysqlTestApplication.class

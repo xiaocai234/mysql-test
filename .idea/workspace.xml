@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ee17ad68-ebbc-4b36-992c-7184a147e67b" name="更改" comment="数据库表" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+        <option value="spring-beans.schema" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;xiaocai234&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:xiaocai234/mysql-test.git&quot;,
+    &quot;accountId&quot;: &quot;3999e64b-cda8-4c39-8491-69ad59d35d67&quot;
+  }
+}</component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="E:\maven\apache-maven-3.9.9" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="E:\maven\apache-maven-3.9.9\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="jreName" value="17" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="37YPin4yT11mZU9L8lIsEjuTSpe" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.CalculatorTest.executor": "Run",
+    "JUnit.CalculatorTest.testAddition.executor": "Run",
+    "JUnit.CalculatorTest.testOperation.executor": "Run",
+    "JUnit.CalculatorTest1.testAddition.executor": "Run",
+    "JUnit.DouyinBizTest.executor": "Run",
+    "JUnit.DouyinBizTest.testSelectTopLikeContentPerUserByPage.executor": "Run",
+    "JUnit.DouyinServiceTest.executor": "Run",
+    "JUnit.DouyinServiceTest.testGetTopLikeContentByUser.executor": "Run",
+    "JUnit.MysqlTestApplicationTests.demoTest.executor": "Run",
+    "JUnit.MysqlTestApplicationTests.executor": "Run",
+    "JUnit.MysqlTestApplicationTests.testAddition.executor": "Run",
+    "JUnit.MysqlTestApplicationTests.testIsPositive.executor": "Run",
+    "JUnit.StringUtilsTest.testIsEmpty_Null.executor": "Run",
+    "Maven.mysql-test [compile].executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "Spring Boot.MysqlTestApplication.executor": "Run",
+    "augment.onboarding.workspace.first.indexed.E:/Demo/learn/mysql-test": "true",
+    "augment.onboarding.workspace.first.indexed.E:/Demo/mysql/mysql-test": "true",
+    "augment.onboarding.workspace.summary.shown.21e0c672cbf46cc09f45f57cad8f8a8c2b09dd569de928890d8b0423dd317549": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/Demo/mysql/mysql-test",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "项目",
+    "project.structure.proportion": "0.15527344",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "profiler.jvm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\Demo\learn\mysql-test\src\main\resources\sql" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.DouyinServiceTest.testGetTopLikeContentByUser">
+    <configuration name="DouyinBizTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="mysql-test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.learning.mysqltest.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.learning.mysqltest" />
+      <option name="MAIN_CLASS_NAME" value="com.learning.mysqltest.DouyinBizTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DouyinBizTest.testSelectTopLikeContentPerUserByPage" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="mysql-test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.learning.mysqltest.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.learning.mysqltest" />
+      <option name="MAIN_CLASS_NAME" value="com.learning.mysqltest.DouyinBizTest" />
+      <option name="METHOD_NAME" value="testSelectTopLikeContentPerUserByPage" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DouyinServiceTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="mysql-test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.learning.mysqltest.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.learning.mysqltest" />
+      <option name="MAIN_CLASS_NAME" value="com.learning.mysqltest.DouyinServiceTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DouyinServiceTest.testGetTopLikeContentByUser" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="mysql-test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.learning.mysqltest.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.learning.mysqltest" />
+      <option name="MAIN_CLASS_NAME" value="com.learning.mysqltest.DouyinServiceTest" />
+      <option name="METHOD_NAME" value="testGetTopLikeContentByUser" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MysqlTestApplicationTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="mysql-test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.learning.mysqltest.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.learning.mysqltest" />
+      <option name="MAIN_CLASS_NAME" value="com.learning.mysqltest.MysqlTestApplicationTests" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MysqlTestApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="mysql-test" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.learning.mysqltest.MysqlTestApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.DouyinServiceTest.testGetTopLikeContentByUser" />
+        <item itemvalue="JUnit.DouyinServiceTest" />
+        <item itemvalue="JUnit.DouyinBizTest" />
+        <item itemvalue="JUnit.DouyinBizTest.testSelectTopLikeContentPerUserByPage" />
+        <item itemvalue="JUnit.MysqlTestApplicationTests" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-a94e463ab2e7-intellij.indexing.shared.core-IU-243.26053.27" />
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-IU-243.26053.27" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="StructureViewState">
+    <option name="selectedTab" value="逻辑" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="ee17ad68-ebbc-4b36-992c-7184a147e67b" name="更改" comment="" />
+      <created>1767077165679</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1767077165679</updated>
+      <workItem from="1767077166877" duration="1110000" />
+      <workItem from="1767157974987" duration="1227000" />
+      <workItem from="1767178572570" duration="7911000" />
+      <workItem from="1767247783846" duration="12233000" />
+      <workItem from="1767348916718" duration="1247000" />
+      <workItem from="1767583146236" duration="7381000" />
+      <workItem from="1767591321054" duration="4771000" />
+      <workItem from="1770075699291" duration="12000" />
+      <workItem from="1771745820991" duration="67724000" />
+      <workItem from="1772790907580" duration="599000" />
+      <workItem from="1772792235129" duration="950000" />
+      <workItem from="1772793334809" duration="350000" />
+      <workItem from="1772793725944" duration="6326000" />
+    </task>
+    <task id="LOCAL-00001" summary="数据库表">
+      <option name="closed" value="true" />
+      <created>1767591372389</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1767591372389</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="数据库表" />
+    <option name="LAST_COMMIT_MESSAGE" value="数据库表" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/com/learning/mysqltest/MysqlTestApplicationTests.java</url>
+          <line>17</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
